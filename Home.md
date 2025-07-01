@@ -16,7 +16,7 @@ I am a content strategist and writer with a foundation in finance, ESG, and SaaS
 | Domain Expertise      | Finance, ESG, SaaS, Technical Content, Technical SEO                              |
 | Years of Experience   | 10+ years                                                                |
 | Key Skills            | Content Strategy, Documentation, Research, Editing, CMS Management     |
-|Technical Skills       | Python, SPSS, R, HTML, Postman API, Canva, Mailchimp, Hootsuite        |
+|Technical Skills       | Python, SPSS, R, HTML, Rest API, Postman API, Canva, Mailchimp, Hootsuite        |
 | Certifications        | NCFM Derivatives, Mutual Funds, Foreign Exchange, Capital Markets, REDD+, TCFD, ICAI, UNITAR, UN Climate change, Carbon Taxation|
 | Tools & Platforms     | WordPress, Notion, Confluence, SEMrush, Ahrefs, Google Workspace, Keyword Surfer |        |
 | Industries Served     | Fintech, Renewable Energy, Enterprise SaaS, Advisory, BFSI                    |
